@@ -11,7 +11,9 @@ module.exports = multer({
     if (file.mimetype.startsWith("image/")) {
       callback(null, true);
     } else {
-      callback(new Error("Only image files are allowed"));
+      const error = new Error("Only image files are allowed");
+      error.statusCode = 400;
+      return callback(error);
     }
   },
 });

@@ -124,7 +124,7 @@ const createEvent = async (req, res, next) => {
   }
 };
 
-const getEvents = async (req, res) => {
+const getEvents = async (req, res, next) => {
   try {
     const filters = {};
 
@@ -223,7 +223,7 @@ const getEvents = async (req, res) => {
       },
     });
   } catch (error) {
-    res.status(500).json({ success: false, message: error.message });
+    return next(error);
   }
 };
 
@@ -545,7 +545,6 @@ const updateEvent = async (req, res, next) => {
       message: "Event updated successfully",
     });
   } catch (error) {
-    console.log(error);
     next(error);
   }
 };

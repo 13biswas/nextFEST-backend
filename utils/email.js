@@ -48,7 +48,7 @@ const emailLayout = (preheader, content) => `
                   <table role="presentation" cellspacing="0" cellpadding="0" border="0">
                     <tr>
                       <td width="38" height="38" align="center" valign="middle" bgcolor="#d6b45d" style="border-radius:10px;color:#10100e;font-size:23px;font-weight:bold">
-                        N
+                        →
                       </td>
                       <td style="padding-left:12px;color:#f4f0e5;font-size:22px;letter-spacing:-0.5px">
                         next<strong style="color:#f0d484">FEST</strong>
@@ -64,7 +64,7 @@ const emailLayout = (preheader, content) => `
               </tr>
               <tr>
                 <td align="center" style="padding:22px 12px 0;color:#b4afa0;font-size:12px;line-height:1.6">
-                  Sent by nextFEST. Discover events and make your next moment memorable.
+                  Sent by nextFEST. Discover events and groups and make your next moment memorable.
                 </td>
               </tr>
             </table>

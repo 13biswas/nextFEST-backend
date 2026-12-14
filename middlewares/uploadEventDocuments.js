@@ -12,7 +12,9 @@ const uploadEventDocuments = multer({
     const extension = path.extname(normalizedName).toLowerCase();
 
     if (file.mimetype !== "application/pdf" || extension !== ".pdf") {
-      return callback(new Error("Only PDF files are allowed"));
+      const error = new Error("Only PDF files are allowed");
+      error.statusCode = 400;
+      return callback(error);
     }
 
     callback(null, true);

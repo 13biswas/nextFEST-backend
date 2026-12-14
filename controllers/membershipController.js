@@ -351,7 +351,7 @@ const joinRequests = async (req, res, next) => {
 
     res.status(200).json({ success: true, data: joinReqs });
   } catch (error) {
-    res.status(500).json({ success: false, message: error.message });
+    return next(error);
   }
 };
 
@@ -364,7 +364,7 @@ const myJoinRequest = async (req, res, next) => {
 
     res.status(200).json({ success: true, data: joinReqs });
   } catch (error) {
-    res.status(500).json({ success: false, message: error.message });
+    return next(error);
   }
 };
 
