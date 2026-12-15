@@ -9,7 +9,7 @@ const app = express();
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://your-frontend.example.com",
+  "https://nextfest-client.onrender.com",
 ];
 
 app.use(
